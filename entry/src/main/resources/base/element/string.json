@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "CodeEcho：HarmonyOS 7 ArkUI 示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "CodeEcho 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "CodeEcho",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
